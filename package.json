@@ -15,7 +15,7 @@
   "files": ["index.js", "index.d.ts", "reference-set.json", "types.json", "changelog.json", "face-measurements.csv", "DATA-LICENSE.md"],
   "engines": { "node": ">=20.10" },
   "homepage": "https://thefaceanalysis.com/face-measurement-statistics",
-  "repository": { "type": "git", "url": "git+https://github.com/thefaceanalysis/thefaceanalysis-data.git" },
+  "repository": { "type": "git", "url": "git+https://github.com/The-Face-Analysis/thefaceanalysis-data.git" },
   "keywords": ["face-analysis", "fwhr", "facial-measurements", "face-shape", "dataset", "statistics"],
   "license": "MIT"
 }
