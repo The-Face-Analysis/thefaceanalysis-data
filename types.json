@@ -19,7 +19,7 @@
   "categories": {
     "face": {
       "hub": "https://thefaceanalysis.com/face-shape",
-      "tool": "https://thefaceanalysis.com/face-shape-detector",
+      "tool": "https://thefaceanalysis.com/face-shape",
       "types": [
         {
           "slug": "diamond",
@@ -88,7 +88,7 @@
     },
     "eye": {
       "hub": "https://thefaceanalysis.com/eye-shape",
-      "tool": "https://thefaceanalysis.com/eye-shape-detector",
+      "tool": "https://thefaceanalysis.com/eye-shape",
       "types": [
         {
           "slug": "hooded",
